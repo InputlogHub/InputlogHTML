@@ -13,17 +13,17 @@
 // 
 #pragma warning disable 1591
 
-namespace InputLog.Core.be.ugent.lt3serv {
-    using System;
-    using System.Web.Services;
+namespace InputLog.Core.Web_References.be_ugent_lt3serv {
     using System.Diagnostics;
-    using System.Web.Services.Protocols;
+    using System;
     using System.Xml.Serialization;
     using System.ComponentModel;
+    using System.Web.Services.Protocols;
+    using System.Web.Services;
     
     
     /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Web.Services", "4.6.1038.0")]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Web.Services", "4.8.10001.0")]
     [System.Diagnostics.DebuggerStepThroughAttribute()]
     [System.ComponentModel.DesignerCategoryAttribute("code")]
     [System.Web.Services.WebServiceBindingAttribute(Name="PreProWSPortBinding", Namespace="http://lt3serv.ugent.be/")]
@@ -39,7 +39,7 @@ namespace InputLog.Core.be.ugent.lt3serv {
         
         /// <remarks/>
         public PreProWS() {
-            this.Url = global::InputLog.Core.Properties.Settings.Default.InputLogCore_be_ugent_lt3serv_PreProWS;
+            this.Url = "http://lt3serv.ugent.be:80/PreProService/PreProWS";
             if ((this.IsLocalFileSystemWebService(this.Url) == true)) {
                 this.UseDefaultCredentials = true;
                 this.useDefaultCredentialsSetExplicitly = false;
@@ -194,11 +194,11 @@ namespace InputLog.Core.be.ugent.lt3serv {
     }
     
     /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Web.Services", "4.6.1038.0")]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Web.Services", "4.8.10001.0")]
     public delegate void submitCompletedEventHandler(object sender, submitCompletedEventArgs e);
     
     /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Web.Services", "4.6.1038.0")]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Web.Services", "4.8.10001.0")]
     [System.Diagnostics.DebuggerStepThroughAttribute()]
     [System.ComponentModel.DesignerCategoryAttribute("code")]
     public partial class submitCompletedEventArgs : System.ComponentModel.AsyncCompletedEventArgs {
@@ -220,11 +220,11 @@ namespace InputLog.Core.be.ugent.lt3serv {
     }
     
     /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Web.Services", "4.6.1038.0")]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Web.Services", "4.8.10001.0")]
     public delegate void checkCompletedEventHandler(object sender, checkCompletedEventArgs e);
     
     /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Web.Services", "4.6.1038.0")]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Web.Services", "4.8.10001.0")]
     [System.Diagnostics.DebuggerStepThroughAttribute()]
     [System.ComponentModel.DesignerCategoryAttribute("code")]
     public partial class checkCompletedEventArgs : System.ComponentModel.AsyncCompletedEventArgs {
@@ -246,11 +246,11 @@ namespace InputLog.Core.be.ugent.lt3serv {
     }
     
     /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Web.Services", "4.6.1038.0")]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Web.Services", "4.8.10001.0")]
     public delegate void acquireCompletedEventHandler(object sender, acquireCompletedEventArgs e);
     
     /// <remarks/>
-    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Web.Services", "4.6.1038.0")]
+    [System.CodeDom.Compiler.GeneratedCodeAttribute("System.Web.Services", "4.8.10001.0")]
     [System.Diagnostics.DebuggerStepThroughAttribute()]
     [System.ComponentModel.DesignerCategoryAttribute("code")]
     public partial class acquireCompletedEventArgs : System.ComponentModel.AsyncCompletedEventArgs {

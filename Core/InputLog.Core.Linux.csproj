@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+	<TargetFramework>net10.0</TargetFramework>
+	<RootNamespace>InputLog.Core</RootNamespace>
+	<AssemblyName>InputLogCore.Linux</AssemblyName>
+	<EnableDefaultItems>false</EnableDefaultItems>
+	<GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+	<Nullable>disable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+	<Compile Include="Events\Event.cs" />
+	<Compile Include="Events\EventType.cs" />
+	<Compile Include="Analyses\Analysis.cs" />
+	<Compile Include="Analyses\AnalysisDescription.cs" />
+	<Compile Include="Analyses\AbstractAnalysisSummary.cs" />
+	<Compile Include="Analyses\EventToString.cs" />
+	<Compile Include="Analyses\General\GeneralAnalysisSummary.cs" />
+	<Compile Include="Analyses\Bigram\**\*.cs" />
+	<Compile Include="Analyses\Copytask\Bigrams\**\*.cs" />
+	<Compile Include="Analyses\Copytask\Elements\**\*.cs" />
+	<Compile Include="Analyses\General\GeneralAnalysisDescription.cs" />
+	<Compile Include="Analyses\GeneralEyetrack\GeneralEyetrackAnalysisDescription.cs" />
+	<Compile Include="IO\CSV\**\*.cs" />
+	<Compile Include="Reporting\ReportValue.cs" />
+	<Compile Include="Reporting\Report\**\*.cs" />
+	<Compile Include="Reporting\ReportTemplate\**\*.cs" />
+	<Compile Include="Reporting\Output\Formatter.cs" />
+	<Compile Include="Reporting\Output\XmlFormatter.cs" />
+	<Compile Include="Util\MathExt.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+	<PackageReference Include="MathNet.Numerics" Version="5.0.0" />
+  </ItemGroup>
+</Project>
